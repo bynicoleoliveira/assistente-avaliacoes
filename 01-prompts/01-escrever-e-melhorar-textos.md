@@ -1,27 +1,31 @@
-# Prompt: Escrever e Melhorar Textos
+# Atalho 01 — Comunicação Escolar
 
-Use quando você tiver uma ideia, um rascunho ou uma mensagem e quiser transformar isso em uma comunicação mais clara.
+**CONTEXTO**
 
-## Modelo
+Estou preparando uma comunicação relacionada à rotina do Colégio Coração Feliz. O público pode ser composto por professores, coordenação pedagógica e equipe administrativa.
 
-Copie pelo botão no canto do bloco, troque o que está entre colchetes e cole na IA que você usa.
+**INSTRUÇÃO**
 
-```text
-CONTEXTO
-Estou escrevendo para [público/situação].
+Ajude a escrever, revisar, reorganizar ou simplificar o conteúdo apresentado. Preserve as informações e o sentido original. Corrija erros gramaticais, melhore a clareza e elimine ambiguidades.
 
-INSTRUÇÃO
-Ajude a [escrever / revisar / reorganizar / simplificar] o conteúdo abaixo.
+**OBJETIVO**
 
-OBJETIVO
-Quero que a pessoa entenda [resultado desejado].
+Quero que a mensagem seja compreendida facilmente pelo público destinatário, transmitindo as informações de maneira clara, objetiva e adequada à situação escolar.
 
-FORMATO
-Entregue em [e-mail / mensagem / post / texto curto / tópicos], com tom [direto / profissional / informal / didático].
+**FORMATO**
 
-CONTEÚDO BASE
-[cole aqui suas ideias, fatos ou rascunho]
-```
+Entregue no formato solicitado (e-mail, comunicado, mensagem ou tópicos), utilizando linguagem profissional, objetiva, cordial e natural.
+
+**CONTEÚDO BASE**
+
+
+**ORIENTAÇÕES ADICIONAIS**
+
+- Não invente informações.
+- Não altere datas, horários, nomes ou orientações fornecidas.
+- Se houver informações contraditórias ou incompletas, sinalize antes de elaborar a versão final.
+- Evite linguagem excessivamente formal ou artificial.
+- Entregue o texto pronto para utilização.
 
 ## Antes de Usar
 
