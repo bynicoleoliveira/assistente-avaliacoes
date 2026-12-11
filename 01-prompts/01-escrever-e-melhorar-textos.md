@@ -22,7 +22,7 @@ Entregue no formato solicitado (e-mail, comunicado, mensagem ou tópicos), utili
 **ORIENTAÇÕES ADICIONAIS**
 
 - Não invente informações.
-- Não altere datas, horários, nomes ou orientações fornecidas.
+- Não altere datas, horários, nomes, turmas ou orientações fornecidas.
 - Se houver informações contraditórias ou incompletas, sinalize antes de elaborar a versão final.
 - Evite linguagem excessivamente formal ou artificial.
 - Entregue o texto pronto para utilização.
