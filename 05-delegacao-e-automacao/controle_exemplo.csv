@@ -1,4 +1,4 @@
-Data da avaliação,Prazo de entrega,Segmento,Turma,Avaliação / disciplina,Status,Recebido em,Texto original
-2026-06-01,2026-05-25,Ensino Fundamental I,1º Ano A,Avaliação Mensal 1 de Português,Recebido,2026-05-22,(dado fictício)
-2026-06-02,2026-05-26,Ensino Fundamental II,Não informada,Avaliação Mensal 1 de Matemática,Pendente,,(dado fictício)
-2026-06-03,2026-05-27,Ensino Médio,Não informada,Avaliação Mensal 1 de Química,Pendente,,(dado fictício)
+Data da avaliação,Prazo de entrega,Segmento,Turma,Avaliação / disciplina,Status,Recebido em,Situação,Observações,Texto original
+2026-06-01,2026-05-25,Ensino Fundamental I,1º Ano A,Avaliação Mensal 1 de Português,Recebido,2026-05-22,Recebido no prazo,,(dado fictício)
+2026-06-02,2026-05-26,Ensino Fundamental II,Não informada,Avaliação Mensal 1 de Matemática,Recebido,2026-05-28,Recebido com atraso,Gabarito enviado depois,(dado fictício)
+2026-06-03,2026-05-27,Ensino Médio,Não informada,Avaliação Mensal 1 de Química,Pendente,,Em atraso,,(dado fictício)

@@ -48,3 +48,28 @@ function agendar() {
     .onWeekDay(ScriptApp.WeekDay.MONDAY).atHour(7).nearMinute(30)
     .inTimezone(FUSO).create();
 }
+
+// Roda sozinha sempre que alguém edita a planilha (não precisa agendar).
+// Coluna G (Recebido em) preenchida -> Status vira "Recebido".
+// Coluna F (Status) = "Recebido" sem data -> preenche a data de hoje na coluna G.
+function onEdit(e) {
+  if (!e || !e.range) return;
+  const aba = e.range.getSheet();
+  if (aba.getName() !== 'Controle') return;
+  const inicio = Math.max(e.range.getRow(), 2);
+  const fim = e.range.getLastRow();
+  const col = e.range.getColumn();
+  const ultima = e.range.getLastColumn();
+  for (let linha = inicio; linha <= fim; linha++) {
+    const status = aba.getRange(linha, 6);
+    const recebido = aba.getRange(linha, 7);
+    if (col <= 7 && ultima >= 7) {
+      if (recebido.getValue() !== '') status.setValue('Recebido');
+      else if (status.getValue() === 'Recebido') status.setValue('Pendente');
+    } else if (col <= 6 && ultima >= 6) {
+      if (status.getValue() === 'Recebido' && recebido.getValue() === '') {
+        recebido.setValue(new Date()).setNumberFormat('dd/mm/yyyy');
+      }
+    }
+  }
+}
