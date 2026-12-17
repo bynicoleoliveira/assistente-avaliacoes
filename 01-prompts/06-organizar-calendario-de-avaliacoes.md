@@ -14,12 +14,15 @@ Destaque conflitos, inconsistências e semanas sem avaliações.
 Ao final, entregue um relatório semanal fácil de consultar.
 ```
 
-## Atalho 2: avisar as famílias
+## Atalho 2: avisar a equipe pedagógica
 
-**Fixo:** usar só o relatório já conferido e entregar apenas o rascunho. **Muda:** a turma e a semana.
+**Fixo:** usar só o relatório já conferido, incluir prazos e pontos a confirmar, e entregar apenas o rascunho. **Muda:** as datas da semana.
 
 ```text
-Com base no relatório de avaliações conferido, escreva um aviso curto às famílias da turma [turma] sobre a semana de [datas].
-Liste data e disciplina, sem acrescentar informações.
+Com base no relatório de avaliações conferido, escreva um aviso para a equipe pedagógica sobre as avaliações da semana de [datas].
+Organize por segmento e, dentro de cada um, por data, turma e disciplina.
+Inclua o prazo de entrega de cada avaliação e destaque conflitos ou pontos a confirmar.
+Use apenas as informações do relatório, sem acrescentar nada. Se algo faltar, escreva "não informado".
+Tom objetivo e cordial, em mensagem curta e pronta para revisão.
 Entregue apenas o rascunho. Eu reviso e envio.
 ```
