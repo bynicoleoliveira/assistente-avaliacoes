@@ -23,7 +23,8 @@ Com base no relatório de avaliações conferido, escreva um aviso para a equipe
 Organize por segmento e, dentro de cada um, por data, turma e disciplina.
 Inclua o prazo de entrega de cada avaliação e destaque conflitos ou pontos a confirmar.
 Use apenas as informações do relatório, sem acrescentar nada. Se algo faltar, escreva "não informado".
-Apresente em lista, uma avaliação por linha, no formato: data, turma, disciplina e prazo de entrega.
+Apresente em lista, uma linha por avaliação, no formato: data, turma, disciplina e prazo de entrega.
+Agrupe na mesma linha as turmas da mesma série que tenham a mesma avaliação no mesmo dia (por exemplo, "3º Ano A e D").
 Tom objetivo e cordial, em mensagem curta e pronta para revisão.
 Entregue apenas o rascunho. Eu reviso e envio.
 ```
