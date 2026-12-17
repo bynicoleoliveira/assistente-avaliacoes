@@ -70,7 +70,7 @@ Destaque conflitos, inconsistências e semanas sem avaliações.
 Ao final, entregue um relatório semanal fácil de consultar.
 ```
 
-**Atalho 2: avisar a equipe pedagógica.** Fica fixo: usar só o relatório já conferido, incluir prazos e pontos a confirmar, e entregar apenas o rascunho. Muda: as datas da semana.
+**Atalho 2: Relatório para a Equipe Pedagógica.** Fica fixo: usar só o relatório já conferido, incluir prazos e pontos a confirmar, e entregar apenas o rascunho. Muda: as datas da semana.
 
 ```text
 Com base no relatório de avaliações conferido, escreva um aviso para a equipe pedagógica sobre as avaliações da semana de [datas].

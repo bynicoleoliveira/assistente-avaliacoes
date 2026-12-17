@@ -14,7 +14,7 @@ Destaque conflitos, inconsistências e semanas sem avaliações.
 Ao final, entregue um relatório semanal fácil de consultar.
 ```
 
-## Atalho 2: avisar a equipe pedagógica
+## Atalho 2: Relatório para a Equipe Pedagógica
 
 **Fixo:** usar só o relatório já conferido, incluir prazos e pontos a confirmar, e entregar apenas o rascunho. **Muda:** as datas da semana.
 
