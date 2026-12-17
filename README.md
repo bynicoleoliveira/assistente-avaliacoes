@@ -54,33 +54,84 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Organizar o calendário de avaliações do 2º trimestre de uma escola por semana, segmento, turma, disciplina e data. O documento original é uma lista longa e cronológica, difícil de consultar e de conferir. Vale a pena porque se repete a cada trimestre e um erro de data ou de turma custa caro.
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+Adaptei o modelo de bom pedido (contexto + instrução + objetivo + formato) e o de delegação. Os atalhos completos estão em [01-prompts/06-organizar-calendario-de-avaliacoes.md](01-prompts/06-organizar-calendario-de-avaliacoes.md).
+
+**Atalho 1: organizar o calendário.** Fica fixo: as regras (não inventar, preservar o original, ordem cronológica, destacar conflitos) e o formato. Muda a cada uso: o documento e o período.
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+Analise o calendário anexado e organize as avaliações de [período] por semana, separando por segmento, turma, disciplina e data.
+Apresente o plano antes de executar.
+Não invente informações e preserve o texto original. Marque o que faltar como "não informado".
+Destaque conflitos, inconsistências e semanas sem avaliações.
+Ao final, entregue um relatório semanal fácil de consultar.
 ```
 
+**Atalho 2: avisar as famílias.** Fica fixo: usar só o relatório já conferido e entregar apenas o rascunho. Muda: a turma e a semana.
+
 ```text
-Cole aqui o seu segundo atalho, já adaptado.
+Com base no relatório de avaliações conferido, escreva um aviso curto às famílias da turma [turma] sobre a semana de [datas].
+Liste data e disciplina, sem acrescentar informações.
+Entregue apenas o rascunho. Eu reviso e envio.
 ```
+
+Também transformei o primeiro atalho em uma skill: [04-skills/03-skill-organizador-de-calendario.md](04-skills/03-skill-organizador-de-calendario.md).
 
 ### Minha Delegação
 
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+OBJETIVO
+Um relatório semanal das avaliações, fácil de consultar, e uma planilha para marcar o que já foi recebido.
+
+CONTEXTO
+Calendário do 2º trimestre de uma escola, com Fundamental I, Fundamental II e Ensino Médio. Cada avaliação tem prazo de entrega de 7 dias antes da data.
+
+RECURSOS
+Somente o documento anexado.
+
+LIMITES
+Não inventar datas, disciplinas ou turmas. Não enviar nem alterar nada sem a minha aprovação.
+
+SUCESSO
+Todas as avaliações presentes, em ordem cronológica, com conflitos e semanas vazias sinalizados.
+
+Antes de começar, mostre como pretende realizar essa tarefa.
 ```
+
+Depois evoluí a tarefa com uma automação: um relatório semanal de pendentes, enviado toda segunda-feira por e-mail ([05-delegacao-e-automacao/03-relatorio-semanal-de-pendentes.md](05-delegacao-e-automacao/03-relatorio-semanal-de-pendentes.md)).
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+Antes de executar, a IA apresentou este plano:
+
+1. **Leitura:** percorrer o documento inteiro, incluindo legendas e observações.
+2. **Extração:** registrar cada avaliação com data, segmento, turma, disciplina e o texto original. O que não estiver informado aparece como "não informado".
+3. **Organização:** agrupar por semana, em ordem cronológica, separando Fundamental I, Fundamental II e Ensino Médio.
+4. **Verificação:** destacar conflitos (duas avaliações no mesmo dia para a mesma turma, avaliações em feriado, recesso ou fim de semana, datas inconsistentes).
+5. **Relatório:** uma tabela por semana, semanas vazias indicadas claramente e alertas no final.
+
+Aprovei o plano sem mudanças e enviei o calendário.
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+O resultado foi um relatório de 14 semanas (25/05 a 28/08) com 290 avaliações (207 no Fundamental I, 38 no Fundamental II e 45 no Ensino Médio).
+
+Alertas e conflitos apontados pela IA:
+
+![Alertas e conflitos do relatório](imagens/relatorio-alertas.png)
+
+Exemplo de uma semana (semana 3):
+
+![Semana 3 do relatório](imagens/relatorio-semana-3.png)
+
+Semanas sem avaliações, com o motivo informado pelo calendário:
+
+![Semanas sem avaliações](imagens/relatorio-semanas-vazias.png)
+
+Como conferi antes de usar: _escreva aqui o que você conferiu de verdade, por exemplo: comparei a semana 3 inteira com o calendário original e as datas, turmas e disciplinas bateram._
 
 ### Como Foi para Você
 
