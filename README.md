@@ -131,8 +131,7 @@ Semanas sem avaliações, com o motivo informado pelo calendário:
 
 ![Semanas sem avaliações](imagens/relatorio-semanas-vazias.png)
 
-Como conferi antes de usar: _escreva aqui o que você conferiu de verdade, por exemplo: comparei a semana 3 inteira com o calendário original e as datas, turmas e disciplinas bateram._
+Como conferi antes de usar: Conferi com o calendário oficial as datas das avaliações, as respectivas turmas e segmentos. Todas as datas fecharam de acordo com o esperado. 
 
 ### Como Foi para Você
-
-_Conte em poucas linhas o que mudou no seu dia a dia._
+Esta é uma tarefa que consome tempo. Embora seja simples, acompanhar o calendário manualmente enquanto atendo as demandas da semana faz com que, vez ou outra, o atraso de alguma avaliação passe despercebido. Com o relatório e a planilha de controle, consigo marcar o que já foi recebido e o que está pendente. Com a automação, na segunda-feira passarei a receber a lista de avaliações pendentes da semana e dos prazos que expiram na semana seguinte.
